@@ -1,0 +1,4 @@
+pathway_id,pathway_name,annual_msw_tonnes,recoverable_tonnes,residual_landfill_tonnes,landfill_diversion_pct,annual_net_tco2e,annual_avoided_tco2e,methane_abatement_pct,fod_20yr_cumulative_tco2e,carbon_credit_revenue_inr_cr,material_recovery_revenue_inr_cr,total_circular_revenue_inr_cr
+baseline_open_dump,Baseline: Deep Unmanaged Open Dump (BAU),624989.5,37772.6,587216.9,6.04,489514.0,0.0,0.0,6419135.5,0.0,32.45,32.45
+sanitary_landfill_lfg,Sanitary Landfill + Active LFG Capture,624989.5,108315.5,516674.0,17.33,170005.0,319509.0,65.27,2266198.0,35.15,55.72,90.87
+circular_recovery,Circular: Compost/Biomethanation + MRF + RDF,624989.5,438363.1,186626.4,70.14,65439.9,424074.1,86.63,974925.7,46.65,152.9,199.55
