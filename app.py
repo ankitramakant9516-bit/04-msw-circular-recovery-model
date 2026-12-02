@@ -107,7 +107,7 @@ def main() -> None:
                 labels={"year": "Operating Year", "annual_tco2e": "Annual Methane (tCO2e/yr)"},
                 title="IPCC 2006 FOD 20-Year Methane Generation Trajectory",
             )
-            st.plotly_chart(fig_fod, use_container_width=True)
+            st.plotly_chart(fig_fod, width="stretch")
         with col_r:
             mass_df = pd.DataFrame(
                 {
@@ -122,16 +122,16 @@ def main() -> None:
                 }
             )
             fig_mass = px.pie(mass_df, names="Stream", values="Annual Tonnes", hole=0.42, title="Circular Pathway Annual Mass Balance")
-            st.plotly_chart(fig_mass, use_container_width=True)
-        st.dataframe(summary_df, use_container_width=True, hide_index=True)
+            st.plotly_chart(fig_mass, width="stretch")
+        st.dataframe(summary_df, width="stretch", hide_index=True)
 
     with tab_map:
-        st.plotly_chart(_render_ward_map(circular_wards_df), use_container_width=True)
+        st.plotly_chart(_render_ward_map(circular_wards_df), width="stretch")
 
     with tab_wards:
         st.dataframe(
             circular_wards_df.sort_values("avoided_tco2e", ascending=False),
-            use_container_width=True,
+            width="stretch",
             hide_index=True,
         )
 
